@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Module 3: Computer Vision Projects
 
 A comprehensive collection of computer vision and deep learning laboratory exercises covering CNN visualization, object detection, and OCR processing.
@@ -254,3 +255,6 @@ After completing all projects, students will understand:
 ---
 
 **Happy Learning! 🚀**
+=======
+# ComputerVision_Mohit
+>>>>>>> 50908667859598de290d13732c6d9c4b5aa4a2c8
